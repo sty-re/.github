@@ -52,9 +52,9 @@ Home-Bildschirm von iPhone und iPad, ohne App Store und ohne Cloud.
 
 | Repo | Was | Stand |
 |---|---|---|
-| [**styr**](https://github.com/sty-re/styr) | Die App selbst: SvelteKit und PostgreSQL, als Docker-Abbild `ghcr.io/sty-re/styr`. Dazu die Website [sty.re](https://sty.re) und die Doku [docs.sty.re](https://docs.sty.re) | im Einsatz |
-| [**styr-homeassistant**](https://github.com/sty-re/styr-homeassistant) | Styr als App in Home Assistant OS mit eigener Datenbank, dazu die Integration: Einkaufsliste als To-do-Liste, Essensplan als Kalender, Vorrat als Sensoren, Aktionen und Assist | im Einsatz |
-| [**styr-waage**](https://github.com/sty-re/styr-waage) | Eine Küchenwaage mit Display, die über WLAN mit Styr spricht: Platinen, Gehäuse und Firmware für den ESP32 | Entwurf |
+| <a href="https://github.com/sty-re/styr"><img src="bilder/symbol.svg" width="48" height="48" alt=""></a><br>[**styr**](https://github.com/sty-re/styr) | Die App selbst: SvelteKit und PostgreSQL, als Docker-Abbild `ghcr.io/sty-re/styr`. Dazu die Website [sty.re](https://sty.re) und die Doku [docs.sty.re](https://docs.sty.re) | im Einsatz |
+| <a href="https://github.com/sty-re/styr-homeassistant"><img src="bilder/symbol-homeassistant.svg" width="48" height="48" alt=""></a><br>[**styr-homeassistant**](https://github.com/sty-re/styr-homeassistant) | Styr als App in Home Assistant OS mit eigener Datenbank, dazu die Integration: Einkaufsliste als To-do-Liste, Essensplan als Kalender, Vorrat als Sensoren, Aktionen und Assist | im Einsatz |
+| <a href="https://github.com/sty-re/styr-waage"><img src="bilder/symbol-waage.svg" width="48" height="48" alt=""></a><br>[**styr-waage**](https://github.com/sty-re/styr-waage) | Eine Küchenwaage mit Display, die über WLAN mit Styr spricht: Platinen, Gehäuse und Firmware für den ESP32 | Entwurf |
 
 ## Installieren
 
