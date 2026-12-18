@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="bilder/symbol.svg" width="88" alt="Styr-Symbol">
+  <a href="https://github.com/sty-re/styr" title="Styr"><img src="bilder/symbol.svg" width="80" alt="Styr"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/sty-re/styr-homeassistant" title="Styr für Home Assistant"><img src="bilder/symbol-homeassistant.svg" width="80" alt="Styr für Home Assistant"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/sty-re/styr-waage" title="Styr-Waage"><img src="bilder/symbol-waage.svg" width="80" alt="Styr-Waage"></a>
 </p>
 
 <h1 align="center">Styr</h1>
